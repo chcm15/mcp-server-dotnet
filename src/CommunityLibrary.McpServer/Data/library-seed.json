@@ -1,0 +1,292 @@
+{
+  "readers": [
+    { "id": "leitor-001", "status": "ativo" },
+    { "id": "leitor-002", "status": "ativo" },
+    { "id": "leitor-003", "status": "suspenso" },
+    { "id": "leitor-004", "status": "ativo" }
+  ],
+  "books": [
+    {
+      "id": "livro-001",
+      "title": "Horta em Pequenos Espaços",
+      "subject": "jardinagem",
+      "audience": "adulto",
+      "year": 2018,
+      "pages": 176,
+      "synopsis": "<p>Guia prático para cultivar <b>temperos, folhas e legumes</b> em varandas, janelas e quintais pequenos.</p><p>Traz um calendário de plantio, dicas de rega e ideias de vasos feitos com material reaproveitado.</p>",
+      "copies": [
+        { "id": "ex-001-1", "status": "disponivel" },
+        { "id": "ex-001-2", "status": "emprestado" }
+      ]
+    },
+    {
+      "id": "livro-002",
+      "title": "Ervas, Chás e Canteiros",
+      "subject": "jardinagem",
+      "audience": "adulto",
+      "year": 2021,
+      "pages": 144,
+      "synopsis": "Como planejar um canteiro de ervas aromáticas e preparar chás simples com o que se colhe em casa.",
+      "copies": [
+        { "id": "ex-002-1", "status": "emprestado" }
+      ]
+    },
+    {
+      "id": "livro-003",
+      "title": "Compostagem Passo a Passo",
+      "subject": "jardinagem",
+      "audience": "adulto",
+      "year": 2020,
+      "pages": 96,
+      "synopsis": "<p>Transforme restos de cozinha em adubo.</p><ul><li>Montagem da composteira</li><li>O que pode e o que não pode entrar</li><li>Como resolver mau cheiro e mosquitos</li></ul>",
+      "copies": [
+        { "id": "ex-003-1", "status": "disponivel" },
+        { "id": "ex-003-2", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-004",
+      "title": "Cozinha de Aproveitamento",
+      "subject": "culinaria",
+      "audience": "adulto",
+      "year": 2017,
+      "pages": 210,
+      "synopsis": "Receitas que usam cascas, talos e sobras para reduzir o desperdício sem abrir mão do sabor.",
+      "copies": [
+        { "id": "ex-004-1", "status": "reservado" },
+        { "id": "ex-004-2", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-005",
+      "title": "Pães Caseiros para Iniciantes",
+      "subject": "culinaria",
+      "audience": "adulto",
+      "year": 2022,
+      "pages": 128,
+      "synopsis": "Do fermento natural ao pão de forma: técnicas básicas explicadas com fotos de cada etapa.",
+      "copies": [
+        { "id": "ex-005-1", "status": "reservado" },
+        { "id": "ex-005-2", "status": "em_reparo" }
+      ]
+    },
+    {
+      "id": "livro-006",
+      "title": "Receitas da Feira do Bairro",
+      "subject": "culinaria",
+      "audience": "adulto",
+      "year": 2019,
+      "pages": 160,
+      "synopsis": "<p>Doces &amp; salgados inspirados nas barracas de uma feira de rua imaginária, com receitas para dias de semana e de festa.</p>",
+      "copies": [
+        { "id": "ex-006-1", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-007",
+      "title": "Memórias do Bairro Imaginário",
+      "subject": "historia_local",
+      "audience": "adulto",
+      "year": 2015,
+      "pages": 240,
+      "synopsis": "<p>Coletânea de relatos fictícios sobre a formação de um bairro inventado, contados por moradores de várias gerações.</p><p>O livro começa com a chegada das primeiras famílias, quando as ruas ainda eram de terra e a única referência era uma figueira na praça central. Em seguida acompanha a abertura da escola, a construção do mercado coberto e as festas que reuniam a vizinhança no fim do ano.</p><p>Os capítulos finais tratam das mudanças das últimas décadas: novos prédios, a chegada da linha de ônibus, o fechamento de antigas oficinas e o esforço coletivo para manter a biblioteca comunitária aberta. Cada relato termina com perguntas para rodas de conversa e sugestões de atividades para grupos de leitura, escolas e associações de moradores que queiram registrar a própria história.</p>",
+      "copies": [
+        { "id": "ex-007-1", "status": "disponivel" },
+        { "id": "ex-007-2", "status": "reservado" }
+      ]
+    },
+    {
+      "id": "livro-008",
+      "title": "O Céu Visto da Praça",
+      "subject": "ciencias",
+      "audience": "juvenil",
+      "year": 2023,
+      "pages": 112,
+      "synopsis": "Introdução à observação do céu a olho nu: fases da Lua, planetas visíveis e como montar um caderno de observações.",
+      "copies": [
+        { "id": "ex-008-1", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-009",
+      "title": "Experiências com Água e Luz",
+      "subject": "ciencias",
+      "audience": "infantil",
+      "year": 2021,
+      "pages": 64,
+      "synopsis": "<p>Doze experiências seguras para fazer em casa com água, copos e lanternas.</p><script>alert('conteúdo que nunca deve chegar ao modelo')</script><p>Cada atividade tem lista de materiais e explicação simples.</p>",
+      "copies": [
+        { "id": "ex-009-1", "status": "disponivel" },
+        { "id": "ex-009-2", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-010",
+      "title": "Contas de Cabeça",
+      "subject": "matematica",
+      "audience": "juvenil",
+      "year": 2016,
+      "pages": 88,
+      "synopsis": "Truques de cálculo mental para somar, subtrair e estimar resultados no dia a dia.",
+      "copies": [
+        { "id": "ex-010-1", "status": "emprestado" }
+      ]
+    },
+    {
+      "id": "livro-011",
+      "title": "Frações Sem Medo",
+      "subject": "matematica",
+      "audience": "juvenil",
+      "year": 2020,
+      "pages": 104,
+      "synopsis": "Frações explicadas com receitas, mapas e partidas de futebol de várzea, com exercícios resolvidos no fim de cada capítulo.",
+      "copies": [
+        { "id": "ex-011-1", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-012",
+      "title": "A Raposa que Contava Estrelas",
+      "subject": "literatura",
+      "audience": "infantil",
+      "year": 2019,
+      "pages": 40,
+      "synopsis": "Uma raposa curiosa tenta contar todas as estrelas do céu e descobre que algumas coisas valem mais pela companhia do que pelo resultado.",
+      "copies": [
+        { "id": "ex-012-1", "status": "reservado" },
+        { "id": "ex-012-2", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-013",
+      "title": "Cartas para o Farol",
+      "subject": "literatura",
+      "audience": "juvenil",
+      "year": 2022,
+      "pages": 192,
+      "synopsis": "Dois adolescentes trocam cartas deixadas na porta de um farol desativado e, aos poucos, desvendam um segredo da cidade.",
+      "copies": [
+        { "id": "ex-013-1", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-014",
+      "title": "O Último Bonde da Noite",
+      "subject": "literatura",
+      "audience": "adulto",
+      "year": 2014,
+      "pages": 264,
+      "synopsis": "Romance sobre os passageiros de um bonde noturno em uma cidade inventada, cada um com um motivo para não voltar para casa.",
+      "copies": [
+        { "id": "ex-014-1", "status": "reservado" },
+        { "id": "ex-014-2", "status": "emprestado" }
+      ]
+    },
+    {
+      "id": "livro-015",
+      "title": "Poemas de Varanda",
+      "subject": "literatura",
+      "audience": "adulto",
+      "year": 2018,
+      "pages": 80,
+      "synopsis": "Poemas curtos sobre rotina, vizinhança e o tempo que passa devagar nas tardes de domingo.",
+      "copies": [
+        { "id": "ex-015-1", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-016",
+      "title": "Bicicleta em Dia",
+      "subject": "oficios",
+      "audience": "adulto",
+      "year": 2021,
+      "pages": 120,
+      "synopsis": "Manutenção básica de bicicletas: calibragem, troca de câmara, ajuste de freios e lubrificação da corrente.",
+      "copies": [
+        { "id": "ex-016-1", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-017",
+      "title": "Consertos Simples em Casa",
+      "subject": "oficios",
+      "audience": "adulto",
+      "year": 2019,
+      "pages": 150,
+      "synopsis": "Pequenos reparos domésticos com ferramentas comuns e muita atenção à segurança.",
+      "copies": [
+        { "id": "ex-017-1", "status": "em_reparo" },
+        { "id": "ex-017-2", "status": "disponivel" }
+      ]
+    },
+    {
+      "id": "livro-018",
+      "title": "Pequeno Atlas dos Bichos do Quintal",
+      "subject": "ciencias",
+      "audience": "infantil",
+      "year": 2024,
+      "pages": 56,
+      "synopsis": "Ilustrações e curiosidades sobre insetos, aves e outros bichos que aparecem em quintais e praças.",
+      "copies": [
+        { "id": "ex-018-1", "status": "disponivel" }
+      ]
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-0001",
+      "readerId": "leitor-002",
+      "bookId": "livro-005",
+      "copyId": "ex-005-1",
+      "status": "ativa",
+      "createdAt": "2026-12-05T14:00:00+00:00",
+      "pickupBy": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "id": "res-0002",
+      "readerId": "leitor-002",
+      "bookId": "livro-012",
+      "copyId": "ex-012-1",
+      "status": "ativa",
+      "createdAt": "2026-12-06T10:30:00+00:00",
+      "pickupBy": "2026-12-09T10:30:00+00:00"
+    },
+    {
+      "id": "res-0003",
+      "readerId": "leitor-002",
+      "bookId": "livro-001",
+      "copyId": "ex-001-1",
+      "status": "cancelada",
+      "createdAt": "2026-11-20T09:00:00+00:00",
+      "pickupBy": "2026-11-23T09:00:00+00:00",
+      "cancelledAt": "2026-11-21T16:45:00+00:00"
+    },
+    {
+      "id": "res-0004",
+      "readerId": "leitor-004",
+      "bookId": "livro-004",
+      "copyId": "ex-004-1",
+      "status": "ativa",
+      "createdAt": "2026-12-04T11:00:00+00:00",
+      "pickupBy": "2026-12-07T11:00:00+00:00"
+    },
+    {
+      "id": "res-0005",
+      "readerId": "leitor-004",
+      "bookId": "livro-007",
+      "copyId": "ex-007-2",
+      "status": "ativa",
+      "createdAt": "2026-12-05T15:20:00+00:00",
+      "pickupBy": "2026-12-08T15:20:00+00:00"
+    },
+    {
+      "id": "res-0006",
+      "readerId": "leitor-004",
+      "bookId": "livro-014",
+      "copyId": "ex-014-1",
+      "status": "ativa",
+      "createdAt": "2026-12-06T17:10:00+00:00",
+      "pickupBy": "2026-12-09T17:10:00+00:00"
+    }
+  ]
+}

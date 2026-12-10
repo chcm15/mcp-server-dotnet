@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CommunityLibrary.McpServer</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol.AspNetCore" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Seed data travels inside the assembly, so the server works from any working directory. -->
+    <Content Remove="Data\**" />
+    <EmbeddedResource Include="Data\library-seed.json" LogicalName="library-seed.json" />
+  </ItemGroup>
+
+</Project>

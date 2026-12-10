@@ -1,0 +1,39 @@
+# Build output
+bin/
+obj/
+artifacts/
+publish/
+
+# Test results and coverage
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment files (never commit)
+.env
+.env.*
+*.pfx
+*.p12
+appsettings.*.local.json
+secrets.json
+
+# Node tooling (MCP Inspector runs through npx)
+node_modules/
